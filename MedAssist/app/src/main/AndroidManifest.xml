@@ -1,0 +1,40 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.medassist">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.MedAssist"
+        android:usesCleartextTraffic="true"> <!-- Permet le trafic HTTP en clair -->
+
+        <!-- Activité principale : IntroActivity -->
+        <activity
+            android:name=".IntroActivity"
+            android:exported="true"> <!-- Obligatoire pour les activités de lancement -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Activité pour les symptômes -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" /> <!-- Pas accessible par d'autres apps -->
+
+        <!-- Activité pour afficher les résultats -->
+        <activity
+            android:name=".ResultActivity"
+            android:exported="false" /> <!-- Pas accessible par d'autres apps -->
+
+        <!-- Activité pour afficher le message de guérison -->
+        <activity
+            android:name=".GoodRecoveryActivity"
+            android:exported="false" /> <!-- Pas accessible par d'autres apps -->
+
+    </application>
+
+</manifest>

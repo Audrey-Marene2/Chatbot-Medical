@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FAFAFA">
+
+    <!-- Logo en haut à gauche -->
+    <ImageView
+        android:id="@+id/app_logo"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/logo"
+        android:contentDescription="Logo de MedAssist"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_margin="8dp" />
+
+    <!-- Image d'accueil centrée -->
+    <ImageView
+        android:id="@+id/home_image"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/hi"
+        android:contentDescription="Image d'accueil"
+        android:layout_below="@id/app_logo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="32dp" />
+
+    <!-- Titre de bienvenue -->
+    <TextView
+        android:id="@+id/welcome_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bonjour, je suis MedAssist, votre assistant de santé virtuelle."
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_below="@id/home_image"
+        android:layout_marginTop="16dp"
+        android:padding="16dp"
+        android:textColor="#333333" />
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/description_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="A partir de vos symptômes, je vous aiderai à savoir de quoi vous souffrez."
+        android:textSize="16sp"
+        android:gravity="center"
+        android:layout_below="@id/welcome_text"
+        android:padding="8dp"
+        android:textColor="#555555" />
+
+    <!-- Bouton démarrer -->
+    <Button
+        android:id="@+id/start_button"
+        android:layout_width="200dp"
+    android:layout_height="wrap_content"
+    android:layout_below="@id/description_text"
+    android:layout_marginTop="180dp"
+    android:text="Démarrer"
+    android:textColor="#FFFFFF"
+    android:background="@drawable/rounded_button"
+    android:elevation="2dp"
+    android:layout_centerHorizontal="true"
+    />
+
+</RelativeLayout>

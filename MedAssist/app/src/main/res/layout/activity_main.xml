@@ -1,0 +1,62 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Toolbar avec flèche de retour -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorPrimary"
+        android:title="Chatbot Médical"
+        android:titleTextColor="@android:color/white"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+    <!-- Espace flexible au-dessus -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- EditText pour entrer les symptômes -->
+    <EditText
+        android:id="@+id/symptoms_edit_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Entrez vos symptômes"
+        android:inputType="text"
+        android:minHeight="48dp"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Bouton pour soumettre les symptômes -->
+    <Button
+        android:id="@+id/submit_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Soumettre"
+        android:layout_marginBottom="16dp"
+        android:minHeight="48dp"
+        android:padding="16dp" />
+
+    <!-- TextView pour afficher la prédiction -->
+    <TextView
+        android:id="@+id/prediction_text_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aucune prédiction"
+        android:paddingTop="20dp"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:visibility="gone" />
+
+    <!-- Espace flexible en dessous -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

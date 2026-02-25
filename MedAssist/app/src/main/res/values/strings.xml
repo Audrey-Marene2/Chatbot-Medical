@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MedAssist </string>
+    <string name="symptoms_prompt">Entrez vos symptômes :</string>
+</resources>

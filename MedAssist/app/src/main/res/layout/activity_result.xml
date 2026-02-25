@@ -1,0 +1,96 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FAFAFA">
+
+    <!-- Toolbar avec flèche de retour -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorPrimary"
+        android:title="Prédiction"
+        android:titleTextColor="#FFFFFF" />
+
+    <!-- Titre de la prédiction -->
+    <TextView
+        android:id="@+id/prediction_text_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Prédiction"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp"
+        android:textColor="#333333" />
+
+    <!-- Boutons pour les catégories -->
+    <Button
+        android:id="@+id/button_causes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Causes"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:elevation="2dp" />
+
+    <Button
+        android:id="@+id/button_treatment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Traitements"
+        android:backgroundTint="#2196F3"
+        android:textColor="#FFFFFF"
+        android:elevation="2dp" />
+
+    <Button
+        android:id="@+id/button_prevention"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Préventions"
+        android:backgroundTint="#FFC107"
+        android:textColor="#FFFFFF"
+        android:elevation="2dp" />
+
+    <Button
+        android:id="@+id/button_complications"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Complications"
+        android:backgroundTint="#F44336"
+        android:textColor="#FFFFFF"
+        android:elevation="2dp" />
+
+    <!-- Section pour afficher les détails -->
+    <TextView
+        android:id="@+id/detail_text_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Détails de la maladie"
+        android:textSize="16sp"
+        android:paddingTop="24dp"
+        android:paddingBottom="16dp"
+        android:background="#EEEEEE"
+        android:padding="12dp"
+        android:gravity="center"
+        android:textColor="#555555" />
+
+    <!-- Bouton OK pour passer à GoodRecoveryActivity -->
+    <Button
+        android:id="@+id/button_ok"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="OK"
+        android:backgroundTint="#9C27B0"
+        android:textColor="#FFFFFF"
+        android:elevation="2dp" />
+
+</LinearLayout>
